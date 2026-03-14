@@ -1,0 +1,174 @@
+{
+    margin:0px;
+    box-sizing:border-box;
+}
+
+.header{
+    max-width:1440px;
+    width:100%;
+    padding:20px;
+    background-color:#f4f6f8;
+}
+
+.size{
+    font-size:1.7rem;
+}
+
+.diagram{
+    display:flex;
+    gap:30px;
+}
+
+.file-upload{
+    max-width:900px;
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    border:1px solid #ddd;
+    margin:20px 0px 0px 20px;
+    border-radius:10px;
+}
+
+.file-upload-primary{
+    background-color:#f2f2f2;
+    padding:20px;
+    border:2px dotted #ddd;
+    font-size:1.6rem;
+    border-radius:10px;
+}
+
+.file-upload-secondary{
+    padding:20px;
+    font-size:1.6rem;
+}
+
+.viewer{
+    padding:20px;
+    overflow: hidden;
+    position: relative;
+}
+
+.viewer img{
+    width:100%;
+    display:block;
+    transition:0.3s;
+}
+
+.zoom-controls{
+    padding:20px;
+    display:flex;
+    gap:10px;
+    z-index: 5;
+}
+
+.zoom-controls button{
+    padding:8px;
+    cursor:pointer;
+}
+
+.components{
+    margin:20px;
+    width:250px;
+    height: 100%;
+    border:1px solid #f2f2f2;
+    font-size:1.6rem;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.section1{
+    padding:10px;
+    background-color:#f2f2f2;
+    border:2px solid #f2f2f2;
+}
+
+.section2{
+    padding:10px;
+    font-size:1.6rem;
+    border:1px solid #f2f2f2;
+}
+
+@media screen and (max-width:320px){
+
+    .size{ font-size:1.2rem; }
+
+    .diagram{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .file-upload{
+        margin:8px;
+        max-width:100%;
+    }
+
+    .components{
+        width:auto;
+        margin:8px;
+    }
+
+    .file-upload-primary,
+    .file-upload-secondary,
+    .section2{
+        font-size:1.2rem;
+        padding:12px;
+    }
+
+    .zoom-controls{
+        flex-wrap:wrap;
+        gap:6px;
+    }
+}
+
+@media screen and (min-width:321px) and (max-width:375px){
+
+    .size{ font-size:1.3rem; }
+
+    .diagram{ flex-direction:column; }
+
+    .file-upload{ margin:10px; }
+
+    .components{
+        width:auto;
+        margin:10px;
+    }
+}
+
+@media screen and (min-width:376px) and (max-width:480px){
+
+    .size{ font-size:1.4rem; }
+
+    .diagram{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .components{ width:auto; }
+}
+
+@media screen and (min-width:481px) and (max-width:768px){
+
+    .diagram{ flex-direction:column; }
+
+    .components{ width:auto; }
+}
+
+@media screen and (min-width:769px) and (max-width:1120px){
+
+    .file-upload{ max-width:600px; }
+
+    .components{ width:220px; }
+}
+
+@media screen and (min-width:1441px) and (max-width:2560px){
+
+    body{
+        display:flex;
+        justify-content:center;
+    }
+
+    .diagram{
+        max-width:1440px;
+        width:100%;
+    }
+}

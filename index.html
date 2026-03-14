@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Diagram Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="header">
+        <span class="size">Sample Diagram Dashboard</span>
+    </div>
+
+    <div class="diagram">
+
+        <div class="file-upload">
+
+            <div class="file-upload-primary">
+                <input type="file" id="fileInput" style="font-size:1.6rem;">
+                <span style="color:#666;">or drop an image here</span>
+            </div>
+
+            <div class="file-upload-secondary">
+                <span id="fileName">Sample Diagram.jpeg</span>
+                <span><a href="#" onclick="replaceFile()">Replace</a></span>
+            </div>
+
+            <div class="viewer">
+                <img id="diagramImage" src="./assests/Screenshot 2026-03-14 112008.png">
+            </div>
+
+            <div class="zoom-controls">
+                <button onclick="zoomIn()">Zoom In</button>
+                <button onclick="zoomOut()">Zoom Out</button>
+                <button onclick="resetZoom()">Reset</button>
+            </div>
+
+        </div>
+
+        <div class="components">
+            <div class="section1">
+                <span><b>Components</b></span>
+            </div>
+
+            <div id="componentsref"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
